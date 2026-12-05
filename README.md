@@ -19,6 +19,7 @@ font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=900&color=38BDF8&cent
 
 Laravel Developer | PHP Full Stack Developer | Problem Solver
 
+
 Turning ideas into reliable, scalable and user-friendly web applications.
 
 </div>
