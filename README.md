@@ -104,7 +104,6 @@ SEO-friendly page structure.
 Admin panel for content management.
 Responsive user interface.
 
-
 Tech Stack: Laravel · MySQL · Bootstrap · JavaScript
 
 ![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)
